@@ -2,393 +2,256 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحمد الزناتي | Ahmed Elzanati</title>
-<meta name="description" content="أحمد الزناتي مطور برمجيات. صاحب منصة مدرسيتي لإدارة التعلّم، وبرامج محاسبة وعيادات وكاشير وحضور وانصراف ببصمة الوجه.">
-<meta property="og:title" content="أحمد الزناتي | مدرسيتي نظام إدارة التعلّم">
-<meta property="og:description" content="منصة مدرسيتي لإدارة التعلّم، وأنظمة محاسبة وعيادات وكاشير وحضور وانصراف. جرّب بنفسك.">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أحمد الزناتي | مطور برمجيات - Ahmed Elzanati, Software Developer</title>
+<meta name="description" content="أحمد الزناتي مطور برمجيات: أنظمة كاشير ومحاسبة وعيادات وحضور ببصمة الوجه. Ahmed Elzanati builds POS, clinic and face attendance systems.">
+<link rel="canonical" href="https://a7zanati.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ahmed Elzanati | أحمد الزناتي - Software Developer">
+<meta property="og:description" content="POS, accounting, clinic and face attendance systems.">
+<meta property="og:url" content="https://a7zanati.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ahmed Elzanati","alternateName":"أحمد الزناتي","jobTitle":"Software Developer","url":"https://a7zanati.github.io/","sameAs":["https://www.youtube.com/@a7zanati","https://github.com/a7zanati"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F4F7F9;--ink:#10283D;--muted:#51657A;--line:#D5DEE6;--card:#fff;--acc:#0B7F72;--acc-ink:#fff;--hi:#F0B44C;--deep:#0E2A3F;--ease:cubic-bezier(.2,.8,.2,1);color-scheme:light}
-:root[data-theme="dark"]{--bg:#0C1822;--ink:#E6EEF4;--muted:#9FB3C4;--line:#243847;--card:#12212D;--acc:#3FC1AE;--acc-ink:#06201C;--deep:#081119;color-scheme:dark}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1822;--ink:#E6EEF4;--muted:#9FB3C4;--line:#243847;--card:#12212D;--acc:#3FC1AE;--acc-ink:#06201C;--deep:#081119;color-scheme:dark}}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif}
-h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.35}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
-.progress{position:fixed;top:0;inset-inline:0;height:3px;background:var(--hi);transform:scaleX(0);transform-origin:right;z-index:50}
-.promo{background:var(--hi);color:#2a1a00;font-size:15px;font-weight:600;text-align:center;padding:7px 44px;position:relative}
-.promo a{text-decoration:underline;margin-inline-start:8px}
-.promo button{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:20px;cursor:pointer;color:inherit}
-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);transition:transform .5s var(--ease)}
-header.hide{transform:translateY(-100%)}
-header .wrap{display:flex;align-items:center;gap:16px;height:64px}
-.logo{font:700 18px "Readex Pro",sans-serif;text-decoration:none;margin-inline-end:auto}
-nav{display:flex;gap:18px;font-size:15px}
-nav a{text-decoration:none;color:var(--muted);position:relative}
-nav a:after{content:"";position:absolute;inset-inline:0;bottom:2px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
-nav a:hover{color:var(--ink)}nav a:hover:after{transform:scaleX(1);transform-origin:left}
-.icon-btn{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;width:38px;height:38px;cursor:pointer;font-size:17px}
-.btn{display:inline-block;border:0;border-radius:8px;padding:11px 22px;font:600 16px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;text-decoration:none;background:var(--acc);color:var(--acc-ink);transition:transform .3s var(--ease),filter .2s}
-.btn.alt{background:none;color:var(--ink);border:1.5px solid var(--ink)}
-.btn:hover{filter:brightness(1.08)}
-section{padding:72px 0}
-h2{font-size:clamp(24px,4vw,34px);margin-bottom:8px}
-.lead{color:var(--muted);max-width:60ch;margin-bottom:28px}
-
-/* ===== حركة بأسلوب Levo: كشف الكلمات بقناع ===== */
-.m{display:inline-block;overflow:hidden;vertical-align:top;padding-block:.12em;margin-block:-.12em}
-.m>span{display:inline-block;transform:translateY(115%);transition:transform 1s var(--ease) calc(var(--i)*70ms + var(--d,0ms))}
-.in .m>span,.m.in>span{transform:none}
-/* ظهور تدريجي عام */
-.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease) var(--d,0ms),transform .9s var(--ease) var(--d,0ms)}
-.rv.in{opacity:1;transform:none}
-/* خط العنوان يترسم */
-.eyebrow{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:15px;margin-bottom:18px}
-.eyebrow:after{content:"";height:1px;width:80px;background:var(--acc);transform:scaleX(0);transform-origin:right;transition:transform 1.2s var(--ease) .2s}
-.eyebrow.in:after{transform:scaleX(1)}
-
-.hero{background:var(--deep);color:#E6EEF4;padding:72px 0 88px;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
-.badge{display:inline-block;background:rgba(240,180,76,.16);color:var(--hi);border:1px solid var(--hi);border-radius:99px;padding:2px 14px;font-size:14px;font-weight:600;margin-bottom:14px}
-h1{font-size:clamp(30px,5vw,50px);margin-bottom:16px}
-.hero p{color:#A9BDCC;max-width:50ch;margin-bottom:24px}
-.hero .btn{background:var(--hi);color:#2a1a00}
-.hero .btn.alt{background:none;color:#E6EEF4;border-color:#E6EEF4}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.scroll{position:absolute;bottom:18px;inset-inline-start:50%;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:#A9BDCC}
-.scroll i{width:1px;height:34px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
-.scroll i:after{content:"";position:absolute;inset-inline:0;top:-50%;height:50%;background:var(--hi);animation:drop 1.8s var(--ease) infinite}
-@keyframes drop{to{top:110%}}
-
-.dash{background:#12212D;border:1px solid #243847;border-radius:14px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.4);transition:transform .3s ease-out;will-change:transform}
-.dash .bar{display:flex;gap:6px;margin-bottom:14px}
-.dash .bar i{width:10px;height:10px;border-radius:50%;background:#2E4657}
-.dash h3{font-size:15px;color:#A9BDCC;font-weight:500;margin-bottom:12px}
-.row{display:grid;grid-template-columns:90px 1fr 38px;gap:10px;align-items:center;font-size:14px;margin-bottom:10px}
-.track{height:8px;background:#1E3342;border-radius:9px;overflow:hidden}
-.fill{height:100%;width:0;background:linear-gradient(90deg,#3FC1AE,#F0B44C);border-radius:9px;transition:width 1.8s var(--ease) calc(var(--k)*150ms)}
-.dash.go .fill{width:var(--w)}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.kpis div{background:#0C1822;border-radius:10px;padding:10px;text-align:center;font-size:13px;color:#A9BDCC}
-.kpis b{display:block;font:700 22px "Readex Pro";color:#fff}
-.kpis b:after{content:"+";color:var(--hi)}
-.live{position:relative;display:inline-block;width:8px;height:8px;border-radius:50%;background:#3FC1AE;margin-inline-end:6px}
-.live:after{content:"";position:absolute;inset:0;border-radius:50%;background:#3FC1AE;animation:ping 1.8s infinite}
-@keyframes ping{to{transform:scale(3.2);opacity:0}}
-
-/* جملة التعريف: الكلمات تنوّر مع السكرول */
-.intro{padding:96px 0;border-bottom:1px solid var(--line)}
-.stmt{font:500 clamp(24px,4.2vw,44px)/1.6 "Readex Pro","IBM Plex Sans Arabic",sans-serif;max-width:24em}
-.stmt .w{opacity:.16;transition:opacity .35s,color .35s}
-.stmt .w.on{opacity:1}
-.stmt .w.k.on{color:var(--acc)}
-
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.chip{background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:5px 16px;font:500 15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;transition:background .3s,color .3s}
-.chip small{color:var(--muted);margin-inline-start:4px}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip[aria-pressed="true"] small{color:inherit}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
-.card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:border-color .3s,transform .5s var(--ease)}
-.card:before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(63,193,174,.16),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none}
-.card:hover{border-color:var(--acc)}.card:hover:before{opacity:1}
-.card.feat{grid-column:1/-1;border:2px solid var(--hi);background:linear-gradient(135deg,var(--card),rgba(240,180,76,.08))}
-.card .tag{font-size:14px;color:var(--acc);font-weight:600;display:flex;gap:8px;align-items:center}
-.card .new{background:var(--hi);color:#2a1a00;border-radius:99px;padding:0 10px;font-size:13px}
-.card h3{font-size:21px}
-.card p{color:var(--muted);font-size:16px}
-.card ul{padding-inline-start:20px;font-size:16px}
-.card li::marker{color:var(--acc)}
-.card .acts{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:8px}
-.card .btn{padding:9px 16px;font-size:15px}
-
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
-.svc div{padding:20px 22px;border-inline-start:1px solid var(--line);position:relative;overflow:hidden}
-.svc div:first-child{border-inline-start:0}
-.svc div:after{content:"";position:absolute;inset-inline:0;bottom:0;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
-.svc div:hover:after{transform:scaleX(1)}
-.svc b{display:block;font-family:"Readex Pro",sans-serif;margin-bottom:4px}
-.svc span{color:var(--muted);font-size:15px}
-
-.yt{background:var(--deep);color:#E6EEF4;border-radius:14px;padding:32px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.yt p{opacity:.8;max-width:46ch}
-.yt .btn{background:var(--hi);color:#2a1a00}
-.cur{display:inline-block;width:.5em;height:2px;background:var(--acc);margin-inline-start:4px;vertical-align:baseline;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+:root{--bg:#0F1B2D;--card:#17263D;--ink:#EEF2F8;--mut:#A8B6CC;--a:#5EDCC4;--g:#F5C26B;--v:#A5AEFF;--line:#2A3C5A;--e:cubic-bezier(.16,1,.3,1);--s1:8px;--s2:13px;--s3:21px;--s4:34px;--s5:55px;--s6:89px}
+:root.light{--bg:#F3F6FA;--card:#fff;--ink:#14233B;--mut:#4E607C;--a:#08796A;--g:#92600A;--v:#4A52B8;--line:#D6DFEA}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.618 "IBM Plex Sans Arabic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,sans-serif;line-height:1.3}
+h1{font-size:clamp(34px,6vw,72px);font-weight:800}
+h2{font-size:clamp(28px,4.4vw,44px)}
+h3{font-size:21px}
+p{color:var(--mut);max-width:55ch}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+.w{width:min(1100px,100% - 42px);margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(13px)}
+header .w{display:flex;align-items:center;gap:var(--s3);height:64px}
+header b{margin-inline-end:auto;font-family:Alexandria}
+nav{display:flex;gap:var(--s3)}
+button,.btn{font:600 16px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:8px var(--s3);display:inline-flex;align-items:center;gap:var(--s1);position:relative;overflow:hidden;isolation:isolate}
+.btn:before,button:before{content:"";position:absolute;inset:0;background:var(--v);opacity:.25;z-index:-1;clip-path:circle(0 at var(--x,50%) var(--y,50%));transition:clip-path .7s var(--e)}
+.btn:hover:before,button:hover:before{clip-path:circle(150% at var(--x,50%) var(--y,50%))}
+.main{background:var(--a);color:var(--bg);border-color:var(--a)}
+section{padding:var(--s6) 0}
+svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.draw *{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s var(--e) .25s}
+.in .draw *,.draw.in *{stroke-dashoffset:0}
+.m{display:inline-block;overflow:hidden;vertical-align:top;padding:.12em .03em}
+.m span{display:inline-block}
+.js [data-split] .m span{transform:translateY(120%) rotate(8deg) scaleY(1.6);filter:blur(6px);transition:1.1s var(--e) calc(var(--i)*65ms)}
+.js [data-split].in .m span{transform:none;filter:none}
+.hero{min-height:100svh;display:grid;align-items:center}
+.hero .w{display:grid;grid-template-columns:1.618fr 1fr;gap:var(--s5);align-items:center}
+.hero p{font-size:21px;margin:var(--s3) 0 var(--s4)}
+.acts{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.tree{position:relative;aspect-ratio:1}
+.tree>svg{position:absolute;inset:0;width:100%;height:100%;stroke:var(--line)}
+.node{position:absolute;width:76px;height:76px;margin:-38px;border-radius:24px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;color:var(--a);animation:born 1s var(--e) both calc(var(--k)*.18s + .7s),float 5s ease-in-out infinite alternate calc(var(--k)*-1.3s)}
+.node svg{width:34px;height:34px}
+.node small{position:absolute;top:100%;white-space:nowrap;color:var(--mut)}
+.core{left:50%;top:50%;border-radius:50%;background:var(--g);color:var(--bg);font:800 21px Alexandria}
+@keyframes born{from{scale:0;rotate:-120deg}}
+@keyframes float{to{translate:0 -13px}}
+.pulse{stroke:var(--g);stroke-dasharray:.08 .92;animation:run 2.6s linear infinite}
+@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.band{overflow:hidden;direction:ltr;border-block:1px solid var(--line);padding:var(--s2) 0;font:800 34px Alexandria;white-space:nowrap;color:var(--v)}
+.slide{position:sticky;top:0;height:100svh;display:grid;align-items:center;background:var(--card);padding-top:55px}
+.slide:nth-child(even){background:var(--bg)}
+.slide .w{display:grid;grid-template-columns:1.618fr 1fr;gap:var(--s5);align-items:center}
+.slide ul{list-style:none;margin:var(--s3) 0}
+.slide li:before{content:"◆";color:var(--c);margin-inline-end:var(--s2);font-size:11px}
+.art{color:var(--c);width:100%;max-height:38svh;stroke-width:.7;filter:drop-shadow(0 0 21px color-mix(in srgb,var(--c) 45%,transparent))}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--s3);margin-top:var(--s4)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:21px;padding:var(--s4) var(--s3);transform-style:preserve-3d;transition:transform .5s var(--e)}
+.card svg{width:44px;height:44px;color:var(--g);margin-bottom:var(--s2)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s4)}
+input,select,textarea{width:100%;font:inherit;padding:var(--s2);border-radius:13px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .full{grid-column:1/-1}
-label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
-input,select,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);transition:border-color .3s,box-shadow .3s}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--acc);box-shadow:0 0 0 3px rgba(63,193,174,.25)}
-input[type=tel]{direction:ltr;text-align:right}
-textarea{min-height:110px;resize:vertical}
-.err{color:#C0392B;font-size:14px;min-height:20px}
-:root[data-theme="dark"] .err{color:#FF8A7A}
-.note{color:var(--muted);font-size:14px}
-footer.site{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:15px}
-footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-.wa{position:fixed;inset-inline-start:18px;bottom:18px;background:#25D366;color:#073b1b;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font:700 13px "Readex Pro",sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .3s var(--ease)}
-.toast{position:fixed;inset-inline-end:18px;bottom:18px;width:min(320px,calc(100vw - 36px));background:var(--card);border:2px solid var(--hi);border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:20;transform:translateY(160%);transition:transform .7s var(--ease)}
-.toast.on{transform:none}
-.toast h3{font-size:17px;margin-bottom:4px}
-.toast p{font-size:14px;color:var(--muted);line-height:1.6;margin-bottom:10px}
-.toast .btn{padding:8px 16px;font-size:14px}
-.toast button.x{position:absolute;inset-inline-start:8px;top:4px;background:none;border:0;font-size:20px;color:var(--muted);cursor:pointer}
-
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.scroll{display:none}nav{display:none}form{grid-template-columns:1fr}.svc div{border-inline-start:0;border-top:1px solid var(--line)}.svc div:first-child{border-top:0}.toast{inset-inline-end:auto;inset-inline-start:18px;bottom:84px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.m>span,.rv{transform:none;opacity:1}.fill{width:var(--w)}.toast{transform:none}.stmt .w{opacity:1}.eyebrow:after{transform:none}}
+footer{border-top:1px solid var(--line);padding:var(--s4) 0}
+.rail{position:fixed;inset-inline-end:13px;top:30%;height:40%;width:2px;background:var(--line);z-index:15}
+.rail i{position:absolute;left:-5px;width:12px;height:12px;border-radius:50%;background:var(--g);box-shadow:0 0 0 6px color-mix(in srgb,var(--g) 25%,transparent);transition:top .2s}
+.tile{position:fixed;z-index:30;pointer-events:none}
+@media(max-width:760px){nav,.rail{display:none}.hero{padding-top:var(--s6)}.hero .w,.slide .w,form{grid-template-columns:1fr}.slide .w{gap:var(--s2);font-size:15px}.art{max-height:18svh;order:-1}.tree{width:min(300px,80vw);margin:auto}}
+@media(max-height:620px){.slide{position:relative;height:auto;padding:var(--s6) 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js [data-split] .m span{transform:none;filter:none}.draw *{stroke-dashoffset:0}}
 </style>
 </head>
 <body>
-<div class="progress" id="prog"></div>
-<div class="promo" id="promo">جديد: منصة «مدرسيتي» لإدارة التعلّم <a href="#madrasity">اعرف أكتر</a><button aria-label="إغلاق الشريط" onclick="this.parentNode.remove()">×</button></div>
-<header id="hdr">
-  <div class="wrap">
-    <a class="logo" href="#top">أحمد الزناتي</a>
-    <nav aria-label="التنقل">
-      <a href="#madrasity">مدرسيتي</a><a href="#projects">أعمالي</a><a href="#services">الخدمات</a><a href="#videos">الفيديوهات</a><a href="#contact">كلمني</a>
-    </nav>
-    <button class="icon-btn" id="theme" aria-label="تغيير الوضع بين فاتح وغامق">◐</button>
-  </div>
-</header>
+<svg hidden>
+<symbol id="pos" viewBox="0 0 24 24"><path pathLength="1" d="M5 10h14l2 10H3zM8 10V4h8v6M7 14h2m3 0h2m-7 3h10"/></symbol>
+<symbol id="tooth" viewBox="0 0 24 24"><path pathLength="1" d="M12 5C8 1 3 4 5 10c1 3 1 11 4 11 2 0 1-6 3-6s1 6 3 6c3 0 3-8 4-11 2-6-3-9-7-5z"/></symbol>
+<symbol id="face" viewBox="0 0 24 24"><path pathLength="1" d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M9 9v2m6-2v2m-3-1v4h-1m-2 2q3 2 6 0"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path pathLength="1" d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></symbol>
+</svg>
+<header><div class="w">
+<b data-en="Ahmed Elzanati">أحمد الزناتي</b>
+<nav><a href="#work" data-en="Work">أعمالي</a><a href="#services" data-en="Services">الخدمات</a><a href="#contact" data-en="Contact">كلمني</a></nav>
+<button id="lang" aria-label="Language / اللغة">EN</button><button id="theme" aria-label="Theme">◐</button>
+</div></header>
+<div class="rail" aria-hidden="true"><i id="dot"></i></div>
 
-<main id="top">
-  <section class="hero" id="madrasity">
-    <div class="wrap">
-      <div>
-        <span class="badge rv">جديد</span>
-        <h1 data-split>مدرسيتي: إدارة المدرسة أو السنتر التعليمي من مكان واحد</h1>
-        <p class="rv" style="--d:700ms">نظام إدارة تعلّم بيجمع الطلاب والمدرسين والدروس والواجبات والاختبارات ومتابعة المستوى، من غير ورق ومن غير لخبطة.</p>
-        <div class="cta rv" style="--d:850ms">
-          <a class="btn mag" id="madLink" href="#" target="_blank" rel="noopener noreferrer">جرّب مدرسيتي الآن</a>
-          <a class="btn alt mag" href="#contact" data-svc="مدرسيتي - نظام إدارة التعلّم">اطلب عرض سعر</a>
-        </div>
-      </div>
-      <div class="dash rv" id="dash" style="--d:400ms" aria-label="مثال لوحة متابعة الطلاب في مدرسيتي">
-        <div class="bar"><i></i><i></i><i></i></div>
-        <h3><span class="live"></span>تقدم الطلاب هذا الأسبوع</h3>
-        <div class="row"><span>الرياضيات</span><div class="track"><div class="fill" style="--w:86%;--k:0"></div></div><span>86%</span></div>
-        <div class="row"><span>العلوم</span><div class="track"><div class="fill" style="--w:72%;--k:1"></div></div><span>72%</span></div>
-        <div class="row"><span>اللغة العربية</span><div class="track"><div class="fill" style="--w:94%;--k:2"></div></div><span>94%</span></div>
-        <div class="row"><span>الإنجليزي</span><div class="track"><div class="fill" style="--w:63%;--k:3"></div></div><span>63%</span></div>
-        <div class="kpis"><div><b data-n="120">0</b>طالب</div><div><b data-n="18">0</b>مدرس</div><div><b data-n="45">0</b>اختبار</div></div>
-      </div>
-    </div>
-    <div class="scroll" aria-hidden="true"><i></i>اسحب</div>
-  </section>
+<main>
+<section class="hero"><div class="w">
+<div>
+<h1 data-split data-en="Ahmed Elzanati builds software that runs your business">أحمد الزناتي، برمجيات بتشغّل شغلك</h1>
+<p data-en="Software developer building point of sale, accounting, clinic and face attendance systems that are simple and fast.">مطور برمجيات. بعمل أنظمة كاشير ومحاسبة وعيادات وحضور ببصمة الوجه، بسيطة وسريعة.</p>
+<div class="acts"><a class="btn main" href="#work" data-en="See my work">شوف أعمالي</a><a class="btn" href="#contact" data-en="Hire me">تواصل معي</a></div>
+</div>
+<div class="tree in" aria-hidden="true">
+<svg class="draw" viewBox="0 0 100 100" stroke-width=".5"><path pathLength="1" d="M50 50C50 25 20 40 18 18"/><path pathLength="1" d="M50 50C75 50 60 20 82 18"/><path pathLength="1" d="M50 50C50 75 80 60 82 82"/><path pathLength="1" d="M50 50C25 50 40 80 18 82"/></svg>
+<svg viewBox="0 0 100 100"><path class="pulse" pathLength="1" d="M50 50C50 25 20 40 18 18M50 50C75 50 60 20 82 18M50 50C50 75 80 60 82 82M50 50C25 50 40 80 18 82"/></svg>
+<div class="node core" style="--k:0">AZ</div>
+<div class="node" style="left:18%;top:18%;--k:1"><svg><use href="#pos"/></svg></div>
+<div class="node" style="left:82%;top:18%;--k:2"><svg><use href="#tooth"/></svg></div>
+<div class="node" style="left:82%;top:82%;--k:3"><svg><use href="#face"/></svg></div>
+<div class="node" style="left:18%;top:82%;--k:4"><svg><use href="#code"/></svg></div>
+</div>
+</div></section>
 
-  <div class="intro"><div class="wrap">
-    <div class="eyebrow rv">نبذة</div>
-    <p class="stmt" id="stmt" data-text=" *أحمد* *الزناتي*، مطور برمجيات. بعمل *أنظمة* *تعليمية* وبرامج *كاشير* و*نقاط* *بيع* و*محاسبة* و*حضور* ببصمة الوجه، *بسيطة* وسريعة و*بتخدم* شغلك فعلًا."></p>
-  </div></div>
+<div class="band" aria-hidden="true"><div id="band" style="display:inline-block">POS ✦ Accounting ✦ Clinics ✦ Face ID ✦ Web ✦ POS ✦ Accounting ✦ Clinics ✦ Face ID ✦ Web ✦ POS ✦ Accounting ✦ Clinics ✦ Face ID ✦ Web ✦ POS ✦ Accounting ✦ Clinics ✦ Face ID ✦ Web ✦ POS ✦ Accounting ✦ Clinics ✦ Face ID ✦ Web ✦ POS ✦ Accounting ✦ Clinics ✦ Face ID ✦ Web ✦ </div></div>
 
-  <section id="projects">
-    <div class="wrap">
-      <div class="eyebrow rv">أعمالي</div>
-      <h2 data-split>أعمالي</h2>
-      <p class="lead rv">اختار من التصنيف البرنامج أو المنصة اللي محتاج تشوفها. كل منتج له موقع فيه تفاصيل أكتر عن المشروع.</p>
-      <div class="chips rv" id="chips" role="group" aria-label="تصفية حسب النوع"></div>
-      <div class="grid" id="grid"></div>
-    </div>
-  </section>
+<div id="work">
+<article class="slide" style="--c:var(--a)"><div class="w"><div>
+<h2 data-split data-en="Dental clinic manager">مدير عيادة الأسنان</h2>
+<p data-en="Appointments, patient files, treatment and accounts in one place.">المواعيد وملفات المرضى والعلاج والحسابات في مكان واحد.</p>
+<ul><li data-en="Appointment booking">حجز المواعيد ومتابعتها</li><li data-en="Patient file and treatment plan">ملف لكل مريض وخطة علاج</li><li data-en="Invoices and clinic accounts">فواتير وحسابات العيادة</li></ul>
+<a class="btn main" href="https://a7zanati.github.io/dental-clinic-manager/" target="_blank" rel="noopener" data-en="Open project">افتح المشروع</a></div>
+<svg class="art draw" viewBox="0 0 24 24"><use href="#tooth"/></svg></div></article>
 
-  <section id="services" style="padding-top:0">
-    <div class="wrap">
-      <div class="eyebrow rv">الخدمات</div>
-      <h2 data-split>أقدر أعملك إيه</h2>
-      <p class="lead rv">لو شغلك محتاج برنامج مخصوص، اكتب تفاصيلك في فورم الاتصال.</p>
-      <div class="svc">
-        <div class="rv"><b>منصات تعليمية</b><span>إدارة طلاب ومدرسين ودروس واختبارات.</span></div>
-        <div class="rv" style="--d:80ms"><b>برامج المحاسبة</b><span>فواتير ومصروفات وتقارير واضحة.</span></div>
-        <div class="rv" style="--d:160ms"><b>إدارة العيادات</b><span>مواعيد وملفات مرضى وحسابات.</span></div>
-        <div class="rv" style="--d:240ms"><b>كاشير ومخازن</b><span>بيع سريع ومتابعة للمخزون.</span></div>
-        <div class="rv" style="--d:320ms"><b>حضور وانصراف</b><span>تسجيل ببصمة الوجه وتقارير.</span></div>
-        <div class="rv" style="--d:400ms"><b>مواقع وصفحات هبوط</b><span>صفحة لعرض منتجاتك وتزيد من ثقة عملائك</span></div>
-      </div>
-    </div>
-  </section>
+<article class="slide" style="--c:var(--g)"><div class="w"><div>
+<h2 data-split data-en="Point of sale system">نظام الكاشير ونقاط البيع</h2>
+<p data-en="Fast checkout for shops: sales, invoices, stock and reports.">كاشير سريع للمحلات: بيع وفواتير ومخزن وتقارير.</p>
+<ul><li data-en="Invoice in seconds">فاتورة في ثواني</li><li data-en="Stock tracking">متابعة المخزون</li><li data-en="Daily and monthly reports">تقارير يومية وشهرية</li></ul>
+<a class="btn main" href="https://a7zanati.github.io/pos-landing/" target="_blank" rel="noopener" data-en="Open project">افتح المشروع</a></div>
+<svg class="art draw" viewBox="0 0 24 24"><use href="#pos"/></svg></div></article>
 
-  <section id="videos" style="padding-top:0">
-    <div class="wrap">
-      <div class="yt rv">
-        <div><h2>شروحات وتجارب على اليوتيوب</h2><p>على القناة هتلاقي شرح للبرامج وتجارب فعلية. اشترك عشان توصلك الفيديوهات الجديدة.</p></div>
-        <a class="btn mag" href="https://www.youtube.com/@a7zanati" target="_blank" rel="noopener noreferrer">افتح القناة</a>
-      </div>
-    </div>
-  </section>
+<article class="slide" style="--c:var(--v)"><div class="w"><div>
+<h2 data-split data-en="Face recognition attendance">الحضور ببصمة الوجه</h2>
+<p data-en="Records staff check-in and check-out by face, with no cards.">بيسجّل حضور وانصراف الموظفين بالوش، من غير كروت.</p>
+<ul><li data-en="Face check-in">تسجيل الحضور بالوش</li><li data-en="Lateness and absence reports">تقارير التأخير والغياب</li><li data-en="No proxy attendance">محدش يبصم عن حد</li></ul>
+<a class="btn main" href="https://a7zanati.github.io/Face-Attendance-System/" target="_blank" rel="noopener" data-en="Open project">افتح المشروع</a></div>
+<svg class="art draw" viewBox="0 0 24 24"><use href="#face"/></svg></div></article>
 
-  <section id="contact" style="padding-top:0">
-    <div class="wrap">
-      <h2 class="rv">احجز مكالمة أو اطلب عرض سعر<i class="cur" aria-hidden="true"></i></h2>
-      <p class="lead rv">املا البيانات واضغط إرسال، هيتفتحلك واتساب والرسالة جاهزة تتبعتلي.</p>
-      <form id="form" class="rv" novalidate>
-        <div><label for="name">اسمك</label><input id="name" autocomplete="name" required><div class="err" id="e-name"></div></div>
-        <div><label for="phone">رقم موبايلك</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required><div class="err" id="e-phone"></div></div>
-        <div><label for="service">محتاج إيه</label><select id="service"></select></div>
-        <div><label for="when">أنسب وقت أكلمك فيه</label><input id="when" placeholder="مثلًا: بكرة بعد العصر"></div>
-        <div class="full"><label for="msg">تفاصيل (اختياري)</label><textarea id="msg" placeholder="احكيلي باختصار شغلك محتاج إيه"></textarea></div>
-        <div class="full"><button class="btn mag" type="submit">إرسال على واتساب</button><p class="note" style="margin-top:8px">بياناتك بتتبعت لي أنا بس على واتساب، ومش بتتحفظ في أي مكان.</p></div>
-      </form>
-    </div>
-  </section>
+<article class="slide" style="--c:var(--a)"><div class="w"><div>
+<h2 data-split data-en="Volume Higher">Volume Higher</h2>
+<p data-en="A light web tool that runs directly in the browser.">أداة ويب خفيفة بتشتغل من المتصفح مباشرة.</p>
+<ul><li data-en="No installation">من غير تثبيت</li><li data-en="Easy to use">سهلة الاستخدام</li></ul>
+<a class="btn main" href="https://a7zanati.github.io/volume-higher/" target="_blank" rel="noopener" data-en="Open project">افتح المشروع</a></div>
+<svg class="art draw" viewBox="0 0 24 24"><use href="#code"/></svg></div></article>
+</div>
+
+<section id="services"><div class="w">
+<h2 data-split data-en="What I can build for you">أقدر أعملك إيه</h2>
+<div class="grid">
+<div class="card"><svg><use href="#pos"/></svg><h3 data-en="POS and accounting">كاشير ومحاسبة</h3><p data-en="Sales, stock, expenses and clear reports.">بيع ومخزون ومصروفات وتقارير واضحة.</p></div>
+<div class="card"><svg><use href="#tooth"/></svg><h3 data-en="Clinic systems">إدارة العيادات</h3><p data-en="Appointments, patient files and billing.">مواعيد وملفات مرضى وحسابات.</p></div>
+<div class="card"><svg><use href="#face"/></svg><h3 data-en="Attendance">حضور وانصراف</h3><p data-en="Face recognition with reports.">تسجيل ببصمة الوجه وتقارير.</p></div>
+<div class="card"><svg><use href="#code"/></svg><h3 data-en="Websites">مواقع وصفحات هبوط</h3><p data-en="Pages that present your product and build trust.">صفحة تعرض منتجك وتزود ثقة عملائك.</p></div>
+</div>
+<div class="acts" style="margin-top:34px"><a class="btn" href="https://www.youtube.com/@a7zanati" target="_blank" rel="noopener" data-en="▶ YouTube demos">▶ شروحاتي على يوتيوب</a><a class="btn" href="https://github.com/a7zanati" target="_blank" rel="noopener">GitHub</a></div>
+</div></section>
+
+<section id="contact"><div class="w">
+<h2 data-split data-en="Let’s talk">خلينا نتكلم</h2>
+<p data-en="Send the form and WhatsApp opens with your message ready.">املا البيانات، وهيفتح واتساب والرسالة جاهزة.</p>
+<form id="form">
+<input name="n" required minlength="2" placeholder="اسمك" data-ph="Your name" aria-label="Name">
+<input name="p" required type="tel" pattern="\+?[0-9 ]{8,16}" placeholder="رقم موبايلك" data-ph="Phone number" aria-label="Phone">
+<textarea class="full" name="m" rows="4" placeholder="محتاج إيه؟" data-ph="What do you need?" aria-label="Message"></textarea>
+<div class="full"><button class="main" data-en="Send on WhatsApp">إرسال على واتساب</button></div>
+</form>
+</div></section>
 </main>
-
-<footer class="site"><div class="wrap"><span>© <span id="yr"></span> أحمد الزناتي - مطور برمجيات</span><a href="https://www.youtube.com/@a7zanati" target="_blank" rel="noopener noreferrer">قناة اليوتيوب</a></div></footer>
-
-<aside class="toast" id="toast" aria-label="إعلان مدرسيتي">
-  <button class="x" aria-label="إغلاق" id="toastX">×</button>
-  <h3>مدرسيتي لإدارة التعلّم</h3>
-  <p>نظّم طلابك ودروسك واختباراتك في منصة واحدة. جرّبها دلوقتي.</p>
-  <a class="btn" id="toastGo" href="#" target="_blank" rel="noopener noreferrer">افتح المنصة</a>
-</aside>
-
-<a class="wa mag" id="wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="كلمني على واتساب">واتس</a>
+<footer><div class="w" data-en="© 2026 Ahmed Elzanati, Software Developer">© 2026 أحمد الزناتي، مطور برمجيات</div></footer>
 
 <script>
-/* ====== عدّل هنا ====== */
-const WHATSAPP = "201064404721";
-const BASE = "https://a7zanati.github.io/";
-const MADRASITY = "https://main-bvxea6i-xu25fw54li7um.de-2.platformsh.site/";
-
-// لإضافة مشروع جديد: انسخ عنصر وضيفه. featured:true بيخليه كارت كبير فوق.
-const PROJECTS = [
-  {id:"madrasity",title:"مدرسيتي — نظام إدارة التعلّم",cat:"منصات تعليمية",isNew:true,featured:true,
-   about:"منصة متكاملة لإدارة المدرسة أو السنتر: الطلاب والمدرسين والدروس والواجبات والاختبارات ومتابعة المستوى.",
-   features:["إدارة الطلاب والمدرسين والفصول","دروس وواجبات واختبارات إلكترونية","متابعة تقدم كل طالب وتقارير"],url:MADRASITY},
-  {id:"dental",title:"مدير عيادة الأسنان",cat:"عيادات",
-   about:"نظام لإدارة عيادة الأسنان: المواعيد وملفات المرضى والعلاج والحسابات في مكان واحد.",
-   features:["حجز المواعيد ومتابعتها","ملف لكل مريض وخطة علاج","فواتير وحسابات العيادة"],url:BASE+"dental-clinic-manager/"},
-  {id:"pos",title:"نظام الكاشير ونقاط البيع",cat:"كاشير ومحاسبة",
-   about:"كاشير سريع للمحلات: بيع وفواتير ومخزن وتقارير من غير تعقيد.",
-   features:["فاتورة في ثواني","متابعة المخزون","تقارير يومية وشهرية"],url:BASE+"pos-landing/"},
-  {id:"face",title:"نظام الحضور ببصمة الوجه",cat:"حضور وانصراف",
-   about:"نظام بيسجّل حضور وانصراف الموظفين ببصمة الوجه، من غير كروت ولا تلاعب.",
-   features:["تسجيل الحضور بالوش","تقارير التأخير والغياب","مفيش كارت يتنسي أو يتبصم عنه حد"],url:BASE+"Face-Attendance-System/"},
-  {id:"volume",title:"Volume Higher",cat:"أدوات",
-   about:"أداة ويب بسيطة وسريعة. افتح الموقع وجرّبها بنفسك.",
-   features:["بتشتغل من المتصفح مباشرة","خفيفة وسهلة الاستخدام","مجانية للتجربة"],url:BASE+"volume-higher/"}
-];
-/* ====================== */
-
-const $=s=>document.querySelector(s);
-const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const waLink=m=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`;
-const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
-$("#madLink").href=MADRASITY;$("#toastGo").href=MADRASITY;
-
-/* ---- كشف العناصر عند الظهور ---- */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15,rootMargin:"0px 0px -6% 0px"});
-const watch=root=>(root||document).querySelectorAll(".rv:not(.in),.eyebrow:not(.in),[data-split]:not(.in)").forEach(el=>io.observe(el));
-
-/* ---- تقسيم العناوين لكلمات بقناع ---- */
-document.querySelectorAll("[data-split]").forEach(el=>{
-  el.setAttribute("aria-label",el.textContent);
-  el.innerHTML=el.textContent.trim().split(/\s+/).map((w,i)=>`<span class="m" aria-hidden="true" style="--i:${i}"><span>${esc(w)}</span></span>`).join(" ");
-});
-
-/* ---- جملة التعريف: الكلمات تنوّر مع السكرول ---- */
-const stmt=$("#stmt");
-stmt.innerHTML=stmt.dataset.text.split(" ").map(w=>{const k=w.startsWith("*");return `<span class="w${k?" k":""}">${esc(w.replace(/\*/g,""))}</span>`}).join(" ");
-const words=[...stmt.children];
-function lightWords(){
-  const r=stmt.getBoundingClientRect(),vh=innerHeight;
-  const p=reduce?1:Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));
-  const n=Math.round(p*words.length);
-  words.forEach((w,i)=>w.classList.toggle("on",i<n));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=document.documentElement,calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+R.classList.add("js");
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")),{threshold:.25});
+function split(el){el.setAttribute("aria-label",el.textContent);el.innerHTML=el.textContent.trim().split(/\s+/).map((w,i)=>`<span class="m" aria-hidden="true"><span style="--i:${i}">${w}</span></span>`).join(" ")}
+$$("[data-en]").forEach(e=>e.dataset.ar=e.textContent);
+$$("[data-ph]").forEach(e=>e.dataset.phar=e.placeholder);
+let lang="ar";
+function setLang(l){
+  lang=l;R.lang=l;R.dir=l=="ar"?"rtl":"ltr";
+  $$("[data-en]").forEach(e=>{e.textContent=e.dataset[l];if(e.hasAttribute("data-split"))split(e)});
+  $$("[data-ph]").forEach(e=>e.placeholder=l=="en"?e.dataset.ph:e.dataset.phar);
+  $("#lang").textContent=l=="ar"?"EN":"ع";
+  try{localStorage.setItem("lang",l)}catch(_){}
 }
+let saved;try{saved=localStorage.getItem("lang")}catch(_){}
+setLang(new URLSearchParams(location.search).get("lang")=="en"||saved=="en"?"en":"ar");
+$$("[data-split],.slide,.art").forEach(e=>io.observe(e));
 
-/* ---- المشاريع والتصفية ---- */
-const cats=["الكل",...new Set(PROJECTS.map(p=>p.cat))];
-let active="الكل";
-const countOf=c=>c==="الكل"?PROJECTS.length:PROJECTS.filter(p=>p.cat===c).length;
-function renderChips(){$("#chips").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===active}" data-c="${esc(c)}">${esc(c)}<small>${countOf(c)}</small></button>`).join("")}
-function renderGrid(){
-  const list=PROJECTS.filter(p=>active==="الكل"||p.cat===active).sort((a,b)=>(b.featured?1:0)-(a.featured?1:0));
-  $("#grid").innerHTML=list.map((p,i)=>`
-    <article class="card rv${p.featured?" feat":""}" id="p-${p.id}" style="--d:${i*90}ms">
-      <span class="tag">${esc(p.cat)}${p.isNew?'<span class="new">جديد</span>':""}</span>
-      <h3>${esc(p.title)}</h3><p>${esc(p.about)}</p>
-      <ul>${p.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
-      <div class="acts"><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">افتح موقع البرنامج</a><button class="btn alt" data-req="${esc(p.title)}">اطلب نسخة</button></div>
-    </article>`).join("");
-  watch($("#grid"));
+/* Golden split: one tile divides by the golden ratio, covers, then scatters */
+let busy=false;
+function goldenSplit(x,y,mid){
+  if(calm){mid();return}
+  if(busy)return;busy=true;
+  let r={l:0,t:0,w:innerWidth,h:innerHeight},parts=[];
+  for(let i=0;i<7;i++){
+    const a={...r},b={...r};
+    if(r.w>r.h){a.w=r.w*.618;b.l+=a.w;b.w-=a.w}else{a.h=r.h*.618;b.t+=a.h;b.h-=a.h}
+    parts.push(a);r=b;
+  }
+  parts.push(r);
+  const tiles=parts.map((p,i)=>{
+    const d=document.createElement("div");d.className="tile";
+    d.style.cssText=`left:${p.l}px;top:${p.t}px;width:${p.w+1}px;height:${p.h+1}px;background:var(${["--card","--v","--a","--g"][i%4]})`;
+    document.body.append(d);
+    const from=`translate(${x-p.l-p.w/2}px,${y-p.t-p.h/2}px) scale(0) rotate(90deg)`;
+    d.animate([{transform:from,borderRadius:"50%"},{transform:"none",borderRadius:"0"}],{duration:650,delay:i*45,easing:"cubic-bezier(.7,0,.2,1)",fill:"both"});
+    return d;
+  });
+  setTimeout(()=>{
+    mid();
+    tiles.forEach((d,i)=>d.animate([{clipPath:"inset(0 0 0 0)"},{clipPath:i%2?"inset(50% 0 50% 0)":"inset(0 50% 0 50%)"}],{duration:600,delay:i*50,easing:"cubic-bezier(.7,0,.2,1)",fill:"forwards"}));
+    setTimeout(()=>{tiles.forEach(d=>d.remove());busy=false},1050);
+  },1000);
 }
-$("#chips").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;active=b.dataset.c;renderChips();renderGrid()});
-function goContact(v){$("#service").value=v;$("#contact").scrollIntoView({behavior:"smooth"});setTimeout(()=>$("#name").focus({preventScroll:true}),400)}
-$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-req]");if(b)goContact(b.dataset.req)});
-document.querySelector("[data-svc]").addEventListener("click",e=>{e.preventDefault();goContact(e.currentTarget.dataset.svc)});
-renderChips();renderGrid();
+const centre=e=>[e.clientX||innerWidth/2,e.clientY||innerHeight/2];
+$$('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();goldenSplit(...centre(e),()=>$(a.hash).scrollIntoView({behavior:"instant"}))});
+$("#lang").onclick=e=>goldenSplit(...centre(e),()=>setLang(lang=="ar"?"en":"ar"));
+$("#theme").onclick=()=>R.classList.toggle("light");
 
-/* ---- إضاءة تتبع الماوس على الكروت ---- */
-$("#grid").addEventListener("pointermove",e=>{const c=e.target.closest(".card");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")});
+/* Scroll-scrubbed slide masks, tracker and velocity-reactive band */
+const slides=$$(".slide"),shapes=[
+  p=>`circle(${p*150}% at 50% 0)`,
+  p=>`polygon(50% ${50-p*150}%,${50+p*150}% 50%,50% ${50+p*150}%,${50-p*150}% 50%)`,
+  p=>`inset(0 ${(1-p)*50}% round ${(1-p)*200}px)`,
+  p=>`polygon(0 0,100% 0,100% ${p*200}%,0 ${p*200-100}%)`];
+let off=0,last=scrollY,speed=0;
+(function frame(){
+  const y=scrollY,h=innerHeight;speed+=(y-last-speed)*.08;last=y;
+  $("#dot").style.top=y/(R.scrollHeight-h)*100+"%";
+  if(!calm){
+    slides.forEach((s,i)=>{
+      const p=Math.min(1,Math.max(0,1-s.getBoundingClientRect().top/h)),next=slides[i+1];
+      const q=next?Math.min(1,Math.max(0,1-next.getBoundingClientRect().top/h)):0;
+      s.style.clipPath=p<1?shapes[i](p*p*(3-2*p)):"none";
+      s.firstElementChild.style.cssText=`transform:scale(${1-q*.15});filter:blur(${q*8}px)`;
+    });
+    off=(off+.6+Math.abs(speed)*.3)%($("#band").offsetWidth/6);
+    $("#band").style.transform=`translateX(${-off}px) skewX(${Math.max(-18,Math.min(18,-speed*.6))}deg)`;
+  }
+  requestAnimationFrame(frame);
+})();
 
-/* ---- أزرار مغناطيسية خفيفة ---- */
-if(!reduce&&matchMedia("(hover:hover)").matches)document.querySelectorAll(".mag").forEach(b=>{
-  b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.28}px)`});
-  b.addEventListener("pointerleave",()=>b.style.transform="");
+/* Pointer: liquid fill origin and 3D card tilt */
+addEventListener("pointermove",e=>{
+  const b=e.target.closest?.(".btn,button");
+  if(b){const r=b.getBoundingClientRect();b.style.setProperty("--x",e.clientX-r.left+"px");b.style.setProperty("--y",e.clientY-r.top+"px")}
 });
-
-/* ---- قائمة الخدمات + واتساب ---- */
-$("#service").innerHTML=[...PROJECTS.map(p=>p.title),"برنامج محاسبة","موقع أو صفحة هبوط","حاجة تانية"].map(s=>`<option>${esc(s)}</option>`).join("");
-$("#wa").href=waLink("السلام عليكم يا أحمد، شفت موقعك وعاوز أستفسر.");
-$("#form").addEventListener("submit",e=>{
-  e.preventDefault();
-  const name=$("#name").value.trim(),phone=$("#phone").value.replace(/[\s-]/g,"");let ok=true;
-  $("#e-name").textContent="";$("#e-phone").textContent="";
-  if(name.length<2){$("#e-name").textContent="اكتب اسمك من فضلك.";ok=false}
-  if(!/^(\+?20|0)?1[0125]\d{8}$/.test(phone)&&!/^\+?\d{8,15}$/.test(phone)){$("#e-phone").textContent="اكتب رقم موبايل صحيح، مثلًا 010987654321.";ok=false}
-  if(!ok)return;
-  const L=["السلام عليكم يا أحمد 👋","الاسم: "+name,"الموبايل: "+phone,"محتاج: "+$("#service").value];
-  if($("#when").value.trim())L.push("أنسب وقت: "+$("#when").value.trim());
-  if($("#msg").value.trim())L.push("التفاصيل: "+$("#msg").value.trim());
-  L.push("(الرسالة من موقعك)");
-  window.open(waLink(L.join("\n")),"_blank","noopener");
+if(!calm)$$(".card").forEach(c=>{
+  c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*14}deg)`};
+  c.onpointerleave=()=>c.style.transform="";
 });
-
-/* ---- لوحة مدرسيتي: الأعمدة تتملي والأرقام تعد ---- */
-setTimeout(()=>$("#dash").classList.add("go"),900);
-document.querySelectorAll("[data-n]").forEach(el=>{
-  const n=+el.dataset.n;
-  setTimeout(()=>{const t0=performance.now();(function tick(t){const k=Math.min((t-t0)/1600,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick)})(t0)},900);
-});
-
-/* ---- السكرول: شريط التقدم + الهيدر + إضاءة الكلمات + براليكس اللوحة ---- */
-let lastY=scrollY,tick=false;
-function onScroll(){
-  const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
-  $("#prog").style.transform=`scaleX(${max>0?y/max:0})`;
-  $("#hdr").classList.toggle("hide",y>260&&y>lastY);
-  lastY=y;
-  lightWords();
-  if(!reduce&&y<innerHeight)$("#dash").style.transform=`translateY(${y*-.06}px)`;
-  tick=false;
-}
-addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
-addEventListener("resize",onScroll);
-onScroll();watch();
-
-/* ---- كارت الإعلان (مرة واحدة في الجلسة) ---- */
-let seen=false;try{seen=sessionStorage.getItem("madToast")}catch(_){}
-if(!seen)setTimeout(()=>$("#toast").classList.add("on"),4500);
-function closeToast(){$("#toast").classList.remove("on");try{sessionStorage.setItem("madToast","1")}catch(_){}}
-$("#toastX").addEventListener("click",closeToast);$("#toastGo").addEventListener("click",closeToast);
-
-/* ---- الوضع الفاتح والغامق ---- */
-const root=document.documentElement;
-try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(_){}
-$("#theme").addEventListener("click",()=>{
-  const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;
-  root.dataset.theme=dark?"light":"dark";
-  try{localStorage.setItem("theme",root.dataset.theme)}catch(_){}
-});
-$("#yr").textContent=new Date().getFullYear();
+$("#form").onsubmit=e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  window.open("https://wa.me/201064404721?text="+encodeURIComponent(`${f.get("n")}\n${f.get("p")}\n${f.get("m")}`),"_blank","noopener");
+};
 </script>
 </body>
 </html>
