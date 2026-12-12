@@ -2,9 +2,11 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>أحمد الزناتي | العد التنازلي للإطلاق</title>
+<title>أحمد الزناتي |Ahmed Elzanati</title>
 <meta name="claude:search" content="صفحة عد تنازلي للإطلاق لمطوّر البرمجيات أحمد الزناتي. تعرض عدّاداً حيّاً بالشهور والأيام والساعات والدقائق والثواني مع خلفية متحركة وجزيئات تفاعلية. تصميم زجاجي داكن بألوان ذهبية دافئة على خلفية سوداء، يشبه صفحات إطلاق المنتجات (coming soon).">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0a09">
+<meta name="description" content="أحمد الزناتي — Ahmed Elzanati">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 :root{--bg:#0b0a09;--ink:#faf6ee;--mut:#a39d90;--c1:#b8862b;--c2:#f6c85f;--c3:#ff8a3d;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);
@@ -29,19 +31,20 @@ main{position:relative;z-index:1;width:min(1080px,92%);padding:5vh 0 3vh;text-al
 h1{font-size:clamp(2.2rem,6.4vw,4.6rem);font-weight:800;line-height:1.25;background:linear-gradient(100deg,var(--ink) 20%,var(--c2),var(--c1),var(--c3),var(--ink) 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
 @keyframes shine{to{background-position:-250% 0}}
 .sub{color:var(--mut);font-size:clamp(1rem,2.2vw,1.25rem);max-width:640px;line-height:1.9;margin-top:-.8rem}
-.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(.5rem,1.6vw,1.2rem);width:100%;direction:ltr}
-.box{position:relative;padding:clamp(1rem,3vw,2rem) .4rem;border-radius:22px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(16px);overflow:hidden;transition:transform .35s,border-color .35s;animation:rise .9s both}
-.box:nth-child(2){animation-delay:.1s}.box:nth-child(3){animation-delay:.2s}.box:nth-child(4){animation-delay:.3s}.box:nth-child(5){animation-delay:.4s}
-@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.9)}}
-.box:hover{transform:translateY(-8px);border-color:var(--c2)}
-.box::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.18),transparent 70%);transform:translateX(-120%);animation:sweep 5s infinite}
-.box:nth-child(even)::before{animation-delay:2s}
-@keyframes sweep{40%,100%{transform:translateX(120%)}}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.5rem,1.6vw,1.2rem);width:100%;direction:ltr}
+.box{position:relative;padding:clamp(1rem,3vw,2rem) .4rem;border-radius:22px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(16px);overflow:hidden;transition:border-color .35s;animation:fall 1.3s cubic-bezier(.22,1.15,.36,1) backwards,wave 4.8s ease-in-out infinite}
+.box{animation-delay:calc(var(--i,0)*.18s),calc(1.5s + var(--i,0)*.4s)}.box:nth-child(2){--i:1}.box:nth-child(3){--i:2}.box:nth-child(4){--i:3}
+@keyframes fall{0%{opacity:0;transform:translateY(-100vh) scaleY(1.5)}55%{opacity:1}100%{transform:none}}
+@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
+.box:hover{border-color:var(--c2)}
+.box::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(246,200,95,.22),transparent 70%);transform:translateY(-120%);animation:sweep 3.6s infinite}
+.box::before{animation-delay:calc(var(--i,0)*.45s)}
+@keyframes sweep{40%,100%{transform:translateY(120%)}}
 .num{font:700 clamp(2.4rem,9vw,6.4rem)/1 'Space Grotesk',monospace;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,var(--ink),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
 .num.tick{animation:flip .5s}
 @keyframes flip{0%{transform:rotateX(90deg);opacity:0}100%{transform:none;opacity:1}}
 .lbl{margin-top:.7rem;color:var(--mut);font-size:clamp(.8rem,1.8vw,1.1rem);font-weight:500}
-.box:nth-child(5) .num{background:linear-gradient(180deg,var(--ink),var(--c3));-webkit-background-clip:text;background-clip:text}
+.box:nth-child(4) .num{background:linear-gradient(180deg,var(--ink),var(--c3));-webkit-background-clip:text;background-clip:text}
 .bar{width:min(620px,100%)}
 .bar div:first-child{display:flex;justify-content:space-between;color:var(--mut);font-size:.9rem;margin-bottom:.6rem}
 .track{height:10px;border-radius:9px;background:var(--card);border:1px solid var(--line);overflow:hidden}
@@ -57,7 +60,7 @@ h1{font-size:clamp(2.2rem,6.4vw,4.6rem);font-weight:800;line-height:1.25;backgro
 footer{position:relative;z-index:1;padding:1.4rem 1rem;color:var(--mut);font-size:.9rem;text-align:center;line-height:1.8}
 footer a{color:var(--c2);text-decoration:none}
 .done{display:none;font-size:clamp(2rem,6vw,4rem);font-weight:800}
-@media (max-width:560px){.grid{grid-template-columns:repeat(3,1fr)}.box:nth-child(4),.box:nth-child(5){grid-column:span 1}}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}.num{font-size:3.4rem}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -65,14 +68,12 @@ footer a{color:var(--c2);text-decoration:none}
 <div class="aurora"><i></i><i></i><i></i></div>
 <canvas id="c"></canvas>
 <main>
-  <div class="logo">AZ</div>
 
-  <div class="grid" id="grid" aria-live="off">
-    <div class="box"><div class="num" data-k="s">00</div><div class="lbl">ثانية</div></div>
-    <div class="box"><div class="num" data-k="m">00</div><div class="lbl">دقيقة</div></div>
-    <div class="box"><div class="num" data-k="h">00</div><div class="lbl">ساعة</div></div>
-    <div class="box"><div class="num" data-k="d">00</div><div class="lbl">يوم</div></div>
+  <div class="grid" id="grid" role="timer" aria-label="العد التنازلي للإطلاق">
     <div class="box"><div class="num" data-k="mo">00</div><div class="lbl">شهر</div></div>
+    <div class="box"><div class="num" data-k="d">00</div><div class="lbl">يوم</div></div>
+    <div class="box"><div class="num" data-k="h">00</div><div class="lbl">ساعة</div></div>
+    <div class="box"><div class="num" data-k="m">00</div><div class="lbl">دقيقة</div></div>
   </div>
   <div class="done" id="done">🚀 انطلقنا!</div>
 
@@ -103,7 +104,7 @@ footer a{color:var(--c2);text-decoration:none}
     var mo=(TARGET.getFullYear()-now.getFullYear())*12+TARGET.getMonth()-now.getMonth();
     if(addMonths(now,mo)>TARGET)mo--;
     var rest=TARGET-addMonths(now,mo);
-    set('mo',mo);set('d',Math.floor(rest/864e5));set('h',Math.floor(rest/36e5)%24);set('m',Math.floor(rest/6e4)%60);set('s',Math.floor(rest/1e3)%60);
+    set('mo',mo);set('d',Math.floor(rest/864e5));set('h',Math.floor(rest/36e5)%24);set('m',Math.floor(rest/6e4)%60);
     var p=Math.min(100,Math.max(0,(now-START)/(TARGET-START)*100));
     document.getElementById('fill').style.width=p.toFixed(1)+'%';
     document.getElementById('pct').textContent=p.toFixed(1)+'%';
@@ -116,14 +117,14 @@ footer a{color:var(--c2);text-decoration:none}
 
   // Interactive particle network
   var cv=document.getElementById('c'),x=cv.getContext('2d'),W,H,P=[],mx=-999,my=-999,cols=['#f6c85f','#ff8a3d','#d9b26a'];
-  function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;P=[];var n=Math.min(90,Math.floor(W*H/16000));for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5,c:cols[i%3]})}
+  function rs(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);P=[];var n=Math.min(90,Math.floor(W*H/16000));for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5,c:cols[i%3]})}
   rs();addEventListener('resize',rs);
   addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY});
   (function draw(){
     x.clearRect(0,0,W,H);
     for(var i=0;i<P.length;i++){var a=P[i];a.x+=a.vx;a.y+=a.vy;
       if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
-      var dx=a.x-mx,dy=a.y-my,d=Math.hypot(dx,dy);if(d<130){a.x+=dx/d*1.6;a.y+=dy/d*1.6}
+      var dx=a.x-mx,dy=a.y-my,d=Math.hypot(dx,dy);if(d<130&&d>0){a.x+=dx/d*1.6;a.y+=dy/d*1.6}
       x.beginPath();x.arc(a.x,a.y,1.8,0,6.3);x.fillStyle=a.c;x.globalAlpha=.9;x.fill();
       for(var j=i+1;j<P.length;j++){var b=P[j],l=Math.hypot(a.x-b.x,a.y-b.y);
         if(l<130){x.globalAlpha=(1-l/130)*.35;x.strokeStyle=a.c;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}
